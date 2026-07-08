@@ -1,0 +1,9 @@
+#Default
+requests
+python-dotenv
+scikit-learn
+pandas
+
+
+#phi4-training
+
