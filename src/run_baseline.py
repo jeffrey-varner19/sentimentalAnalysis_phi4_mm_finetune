@@ -32,4 +32,4 @@ def run_baseline(csv_path: str) -> None:
 
 
 if __name__ == "__main__":
-    run_baseline("/home/jvarn/sentiment-phi4-baseline/data/MELD.Raw/dev_sent_emo.csv")
+    run_baseline("/home/jvarn/sentiment-phi4/data/MELD.Raw/dev_sent_emo.csv")
