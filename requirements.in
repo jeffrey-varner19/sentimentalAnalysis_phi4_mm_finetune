@@ -3,7 +3,7 @@ requests
 python-dotenv
 scikit-learn
 pandas
-
+tqdm
 
 #phi4-training
 
